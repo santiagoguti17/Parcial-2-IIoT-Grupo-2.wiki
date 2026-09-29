@@ -1,33 +1,39 @@
 # 15. Equipo: roles y contribuciones
 
-> ✏️ **COMPLETAR** con los nombres reales y lo que hizo cada uno. En la sustentación responde un integrante al azar por todo el equipo, así que cada uno debe conocer todas las partes.
-
 | Integrante | Rol | Contribuciones principales |
 |---|---|---|
-| ✏️ Integrante 1 | ✏️ (p. ej. PLC y simulación) | ✏️ LADDER y HMI en CODESYS, tabla de variables, validación por simulación |
-| ✏️ Integrante 2 | ✏️ (p. ej. visión por computador) | ✏️ Benchmark de modelos, aplicación de visión en tiempo real, servidor Modbus ([repositorio](https://github.com/Limao0521/VISION_MANDARINAS)) |
-| ✏️ Integrante 3 | ✏️ (p. ej. prototipo físico) | ✏️ Maqueta, cableado, firmware del ESP32, diseño OpenPLC, pruebas físicas |
+| Santiago Urrego | Desarrollador parte electrónica | Prototipo real, conexiones y pruebas |
+| Luis Ramírez | Desarrollador modelo CV| Conexiones y pruebas, modelo de CV |
+| Santiago Gutiérrez | Desarrollador sistema de control | Diseño y validación de OpenPLC y CodeSys, pruebas |
 
-## Distribución por entregable
-
-| Entregable | Responsable | Apoyo |
-|---|---|---|
-| Wiki | ✏️ | ✏️ |
-| Proyecto CODESYS (LADDER + HMI) | ✏️ | ✏️ |
-| Diseño OpenPLC | ✏️ | ✏️ |
-| Visión por computador | ✏️ | ✏️ |
-| Maqueta y firmware ESP32 | ✏️ | ✏️ |
-| Video | ✏️ | ✏️ |
-
-## Acta de reunión
-
-> ✏️ **COMPLETAR** (la rúbrica la valora en el nivel experto).
+## Acta de reunión 1
 
 | Campo | Contenido |
 |---|---|
-| Fecha y hora | ✏️ |
-| Asistentes | ✏️ |
-| Temas tratados | ✏️ (p. ej. arquitectura, reparto de tareas, decisión de usar firmware Arduino en la maqueta por tiempo) |
-| Decisiones | ✏️ |
-| Tareas y responsables | ✏️ |
-| Próxima reunión | ✏️ |
+| Fecha y hora | 25/09/2026 |
+| Asistentes | Santiago Urrego; Santiago Gutiérrez, Santiago Urrego |
+| Temas tratados | Definición del problema, repartición de roles y de tiempos, bocetos de idea |
+
+## Acta de reunión 2
+
+| Campo | Contenido |
+|---|---|
+| Fecha y hora | 26/09/2026 |
+| Asistentes | Santiago Urrego; Santiago Gutiérrez, Santiago Urrego |
+| Temas tratados | Recolección de materiales, Definición de la idea clara, Primeros bocetos de la maqueta e inicio de Codesys |
+
+## Acta de reunión 3
+
+| Campo | Contenido |
+|---|---|
+| Fecha y hora | 27/09/2026 |
+| Asistentes | Santiago Urrego; Santiago Gutiérrez, Santiago Urrego |
+| Temas tratados | Validar CodeSys y replicar en OpenPLC, Montaje inicial de sensores, Puente H y motor, pruebas del montaje |
+
+## Acta de reunión 4
+
+| Campo | Contenido |
+|---|---|
+| Fecha y hora | 28/09/2026 |
+| Asistentes | Santiago Urrego; Santiago Gutiérrez, Santiago Urrego |
+| Temas tratados | Transferir OpenPLC al montaje, pruebas finales con el Computer Vision, depuración de errores, Grabación del video y creación y desarrollo de la Wiki. |
