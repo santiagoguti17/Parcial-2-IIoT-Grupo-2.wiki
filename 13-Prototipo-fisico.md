@@ -57,9 +57,6 @@ stateDiagram-v2
 
 > GPIO 5 es un pin de arranque (*strapping*) del ESP32. Funciona como salida, pero conviene moverlo a otro pin en la siguiente versión.
 
-## Tabla de pines
-Ver [Diagrama eléctrico](07-Diagrama-electrico) (diseño OpenPLC) y la sección anterior (firmware actual).
-
 ## Montaje paso a paso (resumen)
 1. Estructura de la banda con el motor y los tres sensores: uno en el centro y uno en cada extremo.
 2. Tablero de control: ESP32, L298N, pulsadores, final de carrera y LEDs.
