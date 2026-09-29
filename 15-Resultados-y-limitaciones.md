@@ -1,15 +1,15 @@
-# 16. Resultados y limitaciones
+# 15. Resultados y limitaciones
 
 ## Resultados
 
 | Componente | Resultado | Evidencia |
 |---|---|---|
-| LADDER + HMI en CODESYS | Lógica completa controlada por tiempo: marcha/paro, E-STOP, interlock, alarmas, conteo de mandarinas y cajas, HMI animado | [9](09-LADDER-CODESYS), [10](10-HMI-CODESYS), [11](11-Validacion-por-simulacion) |
+| LADDER + HMI en CODESYS | Lógica completa controlada por tiempo: marcha/paro, E-STOP, interlock, alarmas, conteo de mandarinas y cajas, HMI animado | [9](09-LADDER-CODESYS), [10](10-HMI-CODESYS) |
 | Selección del modelo de visión | Benchmark medido de 4 configuraciones sobre 1001 imágenes de test, segmentación COCO y video de banda: YOLOE-26n-seg elegido por tiempo real (25–33 FPS) y calidad de máscara (IoU 0.95, error de tamaño 1.6 %) | [13.1](13-1-Seleccion-del-modelo-de-vision) |
 | Visión en tiempo real | Cámara del celular → PC con GPU: detección, tracking, tamaño y calidad por fruta, decisión única EXPORT/LOCAL; ≈ 17 FPS en el navegador y 60–120 ms de Laya por fruta | [13.2](13-2-Sistema-de-vision-en-tiempo-real) |
 | Calidad superficial | Con 219 recortes de nuestras mandarinas: **97 %** de las limpias aceptadas y **90 %** de las manchadas rechazadas | [13.2](13-2-Sistema-de-vision-en-tiempo-real#por-qué-esta-combinación-medido-con-nuestras-mandarinas) |
-| Comunicación industrial | Servidor Modbus TCP propio con handshake latched + ACK + heartbeat; autotest 6/6 decisiones sin pérdidas | [14](14-Modbus-y-vision-por-computador) |
-| Prototipo físico | Banda bidireccional real con ESP32 + L298N: rampa de velocidad, inversión segura y parada por pérdida de comunicación | [13](13-Prototipo-fisico), [15](15-Validacion-fisica) |
+| Comunicación industrial | Servidor Modbus TCP propio con handshake latched + ACK + heartbeat; autotest 6/6 decisiones sin pérdidas | [13](13-Modbus-y-vision-por-computador) |
+| Prototipo físico | Banda bidireccional real con ESP32 + L298N: rampa de velocidad, inversión segura y parada por pérdida de comunicación | [12](12-Prototipo-fisico), [14](14-Validacion-fisica) |
 
 ## Limitaciones
 
