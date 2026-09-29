@@ -5,8 +5,10 @@
 - **Programa:** `PLC_PRG` en **Ladder Logic Diagram (LD)**, tarea cíclica `MainTask` (20 ms).
 - **27 redes**, agrupadas en secciones y con título y comentario en cada red.
 
-> ✏️ **COMPLETAR:** capturas de cada sección del LADDER en CODESYS:
-> `![Sección A](images/codesys_ld_A.png)` …
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
+
+
+…
 
 Notación: `AND` = contactos en serie, `OR` = ramas en paralelo, `NOT` = contacto NC, `S`/`R` = bobina Set/Reset.
 
