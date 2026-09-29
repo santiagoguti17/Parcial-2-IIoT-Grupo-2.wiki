@@ -15,18 +15,18 @@
 - [10. HMI CODESYS](10-HMI-CODESYS)
 
 **Prototipo físico**
-- [12. LADDER OpenPLC](12-LADDER-OpenPLC)
-- [13. Prototipo físico](13-Prototipo-fisico)
-- [15. Validación física](15-Validacion-fisica)
+- [11. LADDER OpenPLC](12-LADDER-OpenPLC)
+- [12. Prototipo físico](13-Prototipo-fisico)
+- [14. Validación física](15-Validacion-fisica)
 
 **Visión por computador**
-- [14. Visión y comunicación](14-Modbus-y-vision-por-computador)
-- [14.1 Selección del modelo](14-1-Seleccion-del-modelo-de-vision)
-- [14.2 Visión en tiempo real](14-2-Sistema-de-vision-en-tiempo-real)
+- [13. Visión y comunicación](14-Modbus-y-vision-por-computador)
+- [13.1 Selección del modelo](14-1-Seleccion-del-modelo-de-vision)
+- [13.2 Visión en tiempo real](14-2-Sistema-de-vision-en-tiempo-real)
 
 **Cierre**
-- [16. Resultados y limitaciones](16-Resultados-y-limitaciones)
-- [17. Equipo](17-Equipo-roles-y-contribuciones)
-- [18. Uso de IA](18-Uso-de-herramientas-de-IA)
-- [19. Referencias](19-Referencias)
-- [20. Video y archivos](20-Video-y-archivos)
+- [15. Resultados y limitaciones](16-Resultados-y-limitaciones)
+- [16. Equipo](17-Equipo-roles-y-contribuciones)
+- [17. Uso de IA](18-Uso-de-herramientas-de-IA)
+- [18. Referencias](19-Referencias)
+- [19. Video y archivos](20-Video-y-archivos)
