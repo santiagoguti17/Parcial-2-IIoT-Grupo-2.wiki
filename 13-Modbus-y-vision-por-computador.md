@@ -1,4 +1,4 @@
-# 14. Visión por computador y comunicación con el PLC
+# 13. Visión por computador y comunicación con el PLC
 
 **Repositorio del sistema de visión:** [github.com/Limao0521/VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS)
 
