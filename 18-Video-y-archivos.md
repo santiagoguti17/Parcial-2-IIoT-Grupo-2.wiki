@@ -4,7 +4,7 @@
 
 | Dato | Valor |
 |---|---|
-| Enlace | [✏️ **COMPLETAR** (reproducible en MS Teams; no YouTube)](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/santiagourro_unisabana_edu_co/IQAP7AsBRY_1T7HMXbFZYotGAZyc78ws2nes3SWEU5K1N08?e=dIMFXY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Enlace | [Video](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/santiagourro_unisabana_edu_co/IQAP7AsBRY_1T7HMXbFZYotGAZyc78ws2nes3SWEU5K1N08?e=dIMFXY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | Duración | 04:38 Min |
 | Aparecen | Luis Ramírez, Santiago Gutiérrez, Santiago Urrego |
 
