@@ -2,8 +2,8 @@
 
 Aplicación final del [repositorio VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS) (`app.py`). Toma el video de una cámara, clasifica cada mandarina como **EXPORT** o **LOCAL** y publica la decisión para el PLC.
 
-![CV1](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV1.JPEG)
-![CV2](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV2.JPEG)
+![CV1](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV1.jpeg)
+![CV2](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV2.jpeg)
 
 
 ## Arquitectura
