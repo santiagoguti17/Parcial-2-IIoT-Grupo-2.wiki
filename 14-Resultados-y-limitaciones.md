@@ -1,4 +1,4 @@
-# 15. Resultados y limitaciones
+# 14. Resultados y limitaciones
 
 ## Resultados
 
