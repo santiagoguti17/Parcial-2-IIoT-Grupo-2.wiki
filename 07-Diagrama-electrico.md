@@ -1,4 +1,4 @@
-# 7. Diagrama eléctrico
+# 7. Montaje del prototipo
 
 ![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
 
