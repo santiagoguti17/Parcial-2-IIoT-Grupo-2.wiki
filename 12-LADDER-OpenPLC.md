@@ -5,9 +5,10 @@
 - **Programa:** LADDER con **33 rungs**, cada uno comentado.
 - **Comunicación:** Modbus TCP por Wi-Fi (servidor en el ESP32, puerto 502).
 
-> **Estado:** este programa está **diseñado** pero, por falta de tiempo, **no se cargó en el ESP32** de la maqueta. El prototipo físico funciona con el firmware Arduino `motor_clasificador.ino` (ver [13. Prototipo físico](13-Prototipo-fisico#firmware-del-prototipo-motor_clasificadorino)). ✏️ **COMPLETAR:** indicar hasta dónde se llegó (¿se editó en OpenPLC Editor? ¿compiló? ¿se probó en el simulador del editor?).
-
-> ✏️ **COMPLETAR:** capturas de los rungs en OpenPLC Editor: `![Rungs 1-8](images/openplc_ld_1.png)` …
+https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC1.png
+https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC2.png
+https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC3.png
+https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC4.png
 
 ## Qué cambia respecto a CODESYS
 - La **llegada** la confirman los **sensores IR reales** (desaparecen los temporizadores de viaje).
