@@ -24,8 +24,8 @@
 - [13.2 Visión en tiempo real](13-2-Sistema-de-vision-en-tiempo-real)
 
 **Cierre**
-- [14. Resultados y limitaciones](16-Resultados-y-limitaciones)
-- [15. Equipo](17-Equipo-roles-y-contribuciones)
-- [16. Uso de IA](18-Uso-de-herramientas-de-IA)
-- [17. Referencias](19-Referencias)
-- [18. Video y archivos](20-Video-y-archivos)
+- [14. Resultados y limitaciones](14-Resultados-y-limitaciones)
+- [15. Equipo](15-Equipo-roles-y-contribuciones)
+- [16. Uso de IA](16-Uso-de-herramientas-de-IA)
+- [17. Referencias](17-Referencias)
+- [18. Video y archivos](18-Video-y-archivos)
