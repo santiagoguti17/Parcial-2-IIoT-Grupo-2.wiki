@@ -1,4 +1,4 @@
-# 14.2 Sistema de visión en tiempo real
+# 13.2 Sistema de visión en tiempo real
 
 Aplicación final del [repositorio VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS) (`app.py`). Toma el video de una cámara, clasifica cada mandarina como **EXPORT** o **LOCAL** y publica la decisión para el PLC.
 
