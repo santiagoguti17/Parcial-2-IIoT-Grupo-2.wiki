@@ -42,14 +42,11 @@ flowchart LR
 
 La visión **nunca activa el motor directamente**. Publica una decisión y el controlador de la banda la ejecuta, aplicando sus propias condiciones de seguridad. Por eso la interfaz de la visión está encapsulada en una sola clase (`integrations/codesys_modbus.py`) con cuatro métodos (`publish`, `set_fruit_present`, `set_ready`, `frame_tick`). Cambiar de protocolo (OPC-UA, MQTT, TCP simple) solo exige escribir otra clase con esos métodos.
 
-## Estado real de la integración
-
-> **Aclaración importante.** Por falta de tiempo, el LADDER de OpenPLC ([página 12](12-LADDER-OpenPLC)) **no se cargó en el ESP32** del prototipo. La maqueta física funciona con un **firmware Arduino** (`motor_clasificador.ino`), que controla el motor según la clase recibida por Wi-Fi. La tabla resume qué está implementado y qué está diseñado.
 
 | Enlace | Estado | Detalle |
 |---|---|---|
 | Visión → **servidor Modbus TCP** (puerto 502) | ✅ Implementado y probado con un cliente que se comporta como PLC | Mapa de coils/registros y handshake con ACK más abajo. Pensado para que **CODESYS** actúe como Modbus TCP Master. |
-| Firmware ESP32  | ✅ Implementado en la maqueta | Mueve la banda hacia EXPORT o LOCAL con rampa de velocidad. Detalle en [13. Prototipo físico](13-Prototipo-fisico). |
+| Firmware ESP32  | ✅ Implementado en la maqueta | Mueve la banda hacia EXPORT o LOCAL con rampa de velocidad. Detalle en [12. Prototipo físico](12-Prototipo-fisico). |
 | ESP32 con OpenPLC ↔ visión por Modbus (`CV_Result` + `CV_ID`) | 🟡 Diseñado y desplegado | Mapa y handshake de diseño más abajo. |
 
 ## Interfaz implementada: servidor Modbus TCP de la visión
