@@ -49,9 +49,7 @@ La visión **nunca activa el motor directamente**. Publica una decisión y el co
 | Enlace | Estado | Detalle |
 |---|---|---|
 | Visión → **servidor Modbus TCP** (puerto 502) | ✅ Implementado y probado con un cliente que se comporta como PLC | Mapa de coils/registros y handshake con ACK más abajo. Pensado para que **CODESYS** actúe como Modbus TCP Master. |
-| Firmware ESP32 `motor_clasificador.ino` (TCP 8080, comandos `E`/`L`/`S`) | ✅ Implementado en la maqueta | Mueve la banda hacia EXPORT o LOCAL con rampa de velocidad. Detalle en [13. Prototipo físico](13-Prototipo-fisico#firmware-del-prototipo-motor_clasificadorino). |
-| PC → ESP32 (envío de `E`/`L` según la decisión) | ✏️ **COMPLETAR** | El repositorio no incluye el cliente TCP que envía la decisión al puerto 8080. Indicar cómo se hizo en la demo (script aparte, terminal TCP, etc.) y agregarlo al repo. |
-| CODESYS ↔ visión por Modbus | ✏️ **COMPLETAR** (¿se conectó?) | El proyecto CODESYS usa botones del HMI para simular el resultado de la visión ([página 10](10-HMI-CODESYS)). La configuración para conectarlo de verdad está en [14.2](14-2-Sistema-de-vision-en-tiempo-real#configuración-en-codesys-v35). |
+| Firmware ESP32  | ✅ Implementado en la maqueta | Mueve la banda hacia EXPORT o LOCAL con rampa de velocidad. Detalle en [13. Prototipo físico](13-Prototipo-fisico). |
 | ESP32 con OpenPLC ↔ visión por Modbus (`CV_Result` + `CV_ID`) | 🟡 Diseñado, no desplegado | Mapa y handshake de diseño más abajo. |
 
 ## Interfaz implementada: servidor Modbus TCP de la visión
@@ -148,4 +146,3 @@ Para unirlo con la aplicación de visión bastaría con una clase `OpenPlcClient
 | Puerto del firmware ESP32 | TCP **8080** |
 | Web de la visión | HTTPS **8443** (`https://IP_DEL_PC:8443`) |
 | Modbus TCP de la visión | **502** |
-| IP del PC de visión | ✏️ **COMPLETAR** |
