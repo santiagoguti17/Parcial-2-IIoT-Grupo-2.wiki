@@ -50,7 +50,7 @@ La visión **nunca activa el motor directamente**. Publica una decisión y el co
 |---|---|---|
 | Visión → **servidor Modbus TCP** (puerto 502) | ✅ Implementado y probado con un cliente que se comporta como PLC | Mapa de coils/registros y handshake con ACK más abajo. Pensado para que **CODESYS** actúe como Modbus TCP Master. |
 | Firmware ESP32  | ✅ Implementado en la maqueta | Mueve la banda hacia EXPORT o LOCAL con rampa de velocidad. Detalle en [13. Prototipo físico](13-Prototipo-fisico). |
-| ESP32 con OpenPLC ↔ visión por Modbus (`CV_Result` + `CV_ID`) | 🟡 Diseñado, no desplegado | Mapa y handshake de diseño más abajo. |
+| ESP32 con OpenPLC ↔ visión por Modbus (`CV_Result` + `CV_ID`) | 🟡 Diseñado y desplegado | Mapa y handshake de diseño más abajo. |
 
 ## Interfaz implementada: servidor Modbus TCP de la visión
 
