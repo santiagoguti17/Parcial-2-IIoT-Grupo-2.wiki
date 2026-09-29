@@ -1,4 +1,4 @@
-# 16. Equipo: roles y contribuciones
+# 15. Equipo: roles y contribuciones
 
 > ✏️ **COMPLETAR** con los nombres reales y lo que hizo cada uno. En la sustentación responde un integrante al azar por todo el equipo, así que cada uno debe conocer todas las partes.
 
