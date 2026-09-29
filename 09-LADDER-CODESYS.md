@@ -6,7 +6,8 @@
 - **27 redes**, agrupadas en secciones y con título y comentario en cada red.
 
 ![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
-
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
 
 …
 
