@@ -15,13 +15,13 @@
 - [10. HMI CODESYS](10-HMI-CODESYS)
 
 **Prototipo físico**
-- [11. LADDER OpenPLC](12-LADDER-OpenPLC)
-- [12. Prototipo físico](13-Prototipo-fisico)
+- [11. LADDER OpenPLC](11-LADDER-OpenPLC)
+- [12. Prototipo físico](12-Prototipo-fisico)
 
 **Visión por computador**
-- [13. Visión y comunicación](14-Modbus-y-vision-por-computador)
-- [13.1 Selección del modelo](14-1-Seleccion-del-modelo-de-vision)
-- [13.2 Visión en tiempo real](14-2-Sistema-de-vision-en-tiempo-real)
+- [13. Visión y comunicación](13-Modbus-y-vision-por-computador)
+- [13.1 Selección del modelo](13-1-Seleccion-del-modelo-de-vision)
+- [13.2 Visión en tiempo real](13-2-Sistema-de-vision-en-tiempo-real)
 
 **Cierre**
 - [14. Resultados y limitaciones](16-Resultados-y-limitaciones)
