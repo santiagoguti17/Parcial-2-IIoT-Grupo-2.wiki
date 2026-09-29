@@ -5,10 +5,10 @@
 - **Programa:** LADDER con **33 rungs**, cada uno comentado.
 - **Comunicación:** Modbus TCP por Wi-Fi (servidor en el ESP32, puerto 502).
 
-https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC1.png
-https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC2.png
-https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC3.png
-https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC4.png
+![Imagen del montaje] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC1.png)
+![Imagen del montaje] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC2.png)
+![Imagen del montaje] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC3.png)
+![Imagen del montaje] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/PLC4.png)
 
 ## Qué cambia respecto a CODESYS
 - La **llegada** la confirman los **sensores IR reales** (desaparecen los temporizadores de viaje).
