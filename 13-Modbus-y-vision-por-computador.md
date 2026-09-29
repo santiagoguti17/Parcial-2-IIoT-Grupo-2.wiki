@@ -6,9 +6,9 @@ Esta sección se divide en tres páginas:
 
 | Página | Contenido |
 |---|---|
-| **14. Visión y comunicación** (esta página) | Qué hace la visión, cómo se integra con el PLC y qué se implementó realmente |
-| [14.1 Selección del modelo de visión](14-1-Seleccion-del-modelo-de-vision) | Comparación medida de YOLOE-26n-seg y Grounded SAM 2 (benchmark zero-shot) |
-| [14.2 Sistema de visión en tiempo real](14-2-Sistema-de-vision-en-tiempo-real) | La aplicación final: YOLOE + ByteTrack + detector de manchas + Laya Vision, web, Modbus TCP, pruebas |
+| **13. Visión y comunicación** (esta página) | Qué hace la visión, cómo se integra con el PLC y qué se implementó realmente |
+| [13.1 Selección del modelo de visión](14-1-Seleccion-del-modelo-de-vision) | Comparación medida de YOLOE-26n-seg y Grounded SAM 2 (benchmark zero-shot) |
+| [13.2 Sistema de visión en tiempo real](14-2-Sistema-de-vision-en-tiempo-real) | La aplicación final: YOLOE + ByteTrack + detector de manchas + Laya Vision, web, Modbus TCP, pruebas |
 
 ## Qué hace la visión
 
