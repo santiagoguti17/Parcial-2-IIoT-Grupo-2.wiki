@@ -60,7 +60,7 @@ flowchart LR
         APP[YOLOE-26n-seg + ByteTrack<br/>manchas + Laya Vision] --> MBS[Servidor Modbus TCP :502]
     end
     MBS -. "diseñado: CODESYS como master" .-> CS[CODESYS]
-    PC -- "TCP :8080 · E / L / S" --> ESP[ESP32<br/>motor_clasificador.ino]
+    PC -- "TCP :8080 · E / L / S" --> ESP[ESP32<br/>]
     ESP --> L298N[L298N canal B] --> MOT((Motor banda))
 ```
 
@@ -69,5 +69,5 @@ flowchart LR
 | LADDER + HMI en CODESYS (simulación por tiempo) | Implementado ([9](09-LADDER-CODESYS), [10](10-HMI-CODESYS)) |
 | Visión por computador en tiempo real | Implementada ([14.2](14-2-Sistema-de-vision-en-tiempo-real)) |
 | Servidor Modbus TCP de la visión + handshake | Implementado y probado con un cliente tipo PLC ([14](14-Modbus-y-vision-por-computador)) |
-| ESP32 moviendo la banda según la clase | Implementado con firmware Arduino ([13](13-Prototipo-fisico#firmware-del-prototipo-motor_clasificadorino)) |
+| ESP32 moviendo la banda según la clase | Implementado con firmware ([13](13-Prototipo-fisico#firmware-del-prototipo-motor_clasificadorino)) |
 | LADDER OpenPLC en el ESP32, sensores IR, pulsadores y pilotos físicos | Diseñado ([12](12-LADDER-OpenPLC), [7](07-Diagrama-electrico)); **no desplegado** por falta de tiempo |
