@@ -119,7 +119,7 @@ SELFTEST OK (coil): 6/6 decisiones en orden, sin perdidas; escrituras invalidas 
 
 ## Interfaz diseñada: visión → ESP32 con OpenPLC (no desplegada)
 
-Diseño para cuando el LADDER de la [página 12](12-LADDER-OpenPLC) se cargue en el ESP32. Aquí los roles se invierten: el **ESP32 es el servidor Modbus** y un script Python del PC es el cliente. El mapa se verificó en el código fuente del firmware que genera OpenPLC Editor 4.2.1 para el ESP32 (coils = `%QX`; holding registers 0–31 = `%QW0–31`; 32–51 = `%MW0–19`).
+Diseño para cuando el LADDER de la [página 11](11-LADDER-OpenPLC) se cargue en el ESP32. Aquí los roles se invierten: el **ESP32 es el servidor Modbus** y un script Python del PC es el cliente. El mapa se verificó en el código fuente del firmware que genera OpenPLC Editor 4.2.1 para el ESP32 (coils = `%QX`; holding registers 0–31 = `%QW0–31`; 32–51 = `%MW0–19`).
 
 | Dato | Variable PLC | Tipo Modbus | Dirección | Acceso desde Python |
 |---|---|---|---|---|
