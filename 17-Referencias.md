@@ -59,5 +59,3 @@
 [24] Grupo 2, "VISION_MANDARINAS: clasificador de mandarinas en tiempo real (YOLOE-26n-seg + Laya Vision + Modbus TCP)," GitHub repository, 2026. [Online]. Available: https://github.com/Limao0521/VISION_MANDARINAS
 
 [25] Anthropic, "Claude Code," software. [Online]. Available: https://claude.com/claude-code
-
-> ✏️ Antes de entregar, confirmar año, edición y DOI de cada referencia en la fuente oficial, y agregar las que el equipo haya consultado adicionalmente (apuntes del curso, tutoriales, etc.).
