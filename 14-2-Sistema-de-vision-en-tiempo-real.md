@@ -36,7 +36,6 @@ CÁMARA (navegador del celular / PC, o webcam local) ─ recorte ROI
 | `integrations/codesys_modbus.py` | Servidor Modbus TCP + handshake + modo simulación |
 | `web/` | Interfaz (HTML/JS/CSS) |
 | `trackers/bytetrack_mandarinas.yaml` | ByteTrack ajustado |
-| `motor_clasificador.ino` | Firmware del ESP32 de la maqueta (ver [13](13-Prototipo-fisico#firmware-del-prototipo-motor_clasificadorino)) |
 
 ## 1. Detección, segmentación y tracking
 
