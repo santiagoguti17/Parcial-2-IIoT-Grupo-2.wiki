@@ -1,6 +1,6 @@
 # 7. Diagrama eléctrico
 
-> `![Diagrama eléctrico](images/montaje.JPEG)`
+[Diagrama eléctrico](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/montaje.JPEG)
 
 ## Tabla de conexiones al PLC (ESP32 DevKit 30 pines)
 
