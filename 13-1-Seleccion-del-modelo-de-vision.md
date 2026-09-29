@@ -1,4 +1,4 @@
-# 14.1 Selección del modelo de visión (benchmark zero-shot)
+# 13.1 Selección del modelo de visión (benchmark zero-shot)
 
 *Los números entre corchetes remiten a las [Referencias](19-Referencias).*
 
