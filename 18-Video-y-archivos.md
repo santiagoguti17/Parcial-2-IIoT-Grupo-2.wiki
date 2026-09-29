@@ -4,9 +4,9 @@
 
 | Dato | Valor |
 |---|---|
-| Enlace | ✏️ **COMPLETAR** (reproducible en MS Teams; no YouTube) |
-| Duración | ✏️ (máximo 10 min) |
-| Aparecen | ✏️ todos los integrantes |
+| Enlace | [✏️ **COMPLETAR** (reproducible en MS Teams; no YouTube)](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/santiagourro_unisabana_edu_co/IQAP7AsBRY_1T7HMXbFZYotGAZyc78ws2nes3SWEU5K1N08?e=dIMFXY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
+| Duración | 04:38 Min |
+| Aparecen | Luis Ramírez, Santiago Gutiérrez, Santiago Urrego |
 
 Contenido sugerido: HMI de CODESYS (start, exportación, local, conteo de cajas, E-STOP y alarmas) → maqueta → aplicación de visión clasificando una mandarina limpia y una manchada → banda moviéndose hacia el destino → panel con contadores y señales Modbus.
 
@@ -14,10 +14,6 @@ Contenido sugerido: HMI de CODESYS (start, exportación, local, conteo de cajas,
 
 | Archivo | Contenido | Enlace |
 |---|---|---|
-| Proyecto CODESYS (.zip) | Proyecto `.project` con el LADDER, las variables y el HMI | ✏️ |
-| Proyecto OpenPLC (.zip) | Proyecto de OpenPLC Editor 4.2.1 (diseño, no desplegado en la maqueta) | ✏️ |
-| Repositorio de visión | Benchmark, aplicación en tiempo real, servidor Modbus, pruebas y firmware `motor_clasificador.ino` | [github.com/Limao0521/VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS) |
-| Resultados del benchmark | Tablas, matrices de confusión, ejemplos y videos anotados | [`results/`](https://github.com/Limao0521/VISION_MANDARINAS/tree/main/results) |
-| Registro de decisiones de la demo | `data/logs/decisions.csv` y recortes clasificados | ✏️ (se genera al ejecutar; no está en el repositorio) |
-
-✏️ Si los .zip se suben a este repositorio, enlazarlos aquí.
+| Proyecto CODESYS | Proyecto `.project` con el LADDER, las variables y el HMI | [Archivo CodeSys](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/Clasificador_mandarinas.project) |
+| Proyecto OpenPLC | Proyecto de OpenPLC Editor 4.2.1 | [Carpeta OpenPLC] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/tree/main/Clasificador_OpenPLC) |
+| Repositorio de visión | Benchmark, aplicación en tiempo real, servidor Modbus, pruebas | [Repo Mandarinas](https://github.com/Limao0521/VISION_MANDARINAS) |
