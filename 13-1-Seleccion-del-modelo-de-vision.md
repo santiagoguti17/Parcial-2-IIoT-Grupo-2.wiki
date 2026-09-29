@@ -91,7 +91,7 @@ Tiempo de Grounded SAM 2: Grounding DINO 241 ms + SAM 2 48 ms. El cuello de bote
 3. **Ninguno sirve tal cual para la clase.** Grounded SAM 2 acierta 0.84 en fotos, pero en el video de banda detectó solo **1 de 15** frutas BAD: no reconoce como "orange" una fruta muy podrida, y las manchas pequeñas no activan los prompts de defecto.
 4. **Recursos:** YOLOE usa ≈ 0.1–0.3 GB de VRAM frente a 1.9–2.8 GB, y se integra con un solo modelo (`model.track()`).
 
-Descartado: una regla de manchas por color aplicada a FruitNet no superó 0.47 de accuracy, porque la piel verde o moteada de las naranjas *Good* del dataset dispara el criterio. Por eso, en la aplicación final, el detector de manchas se rediseñó con contraste local y se ajustó con fotos de nuestras propias mandarinas ([14.2](14-2-Sistema-de-vision-en-tiempo-real#calidad-superficial-manchas--laya-vision)).
+Descartado: una regla de manchas por color aplicada a FruitNet no superó 0.47 de accuracy, porque la piel verde o moteada de las naranjas *Good* del dataset dispara el criterio. Por eso, en la aplicación final, el detector de manchas se rediseñó con contraste local y se ajustó con fotos de nuestras propias mandarinas ([13.2](13-2-Sistema-de-vision-en-tiempo-real#calidad-superficial-manchas--laya-vision)).
 
 ## Medición de tamaño desde la máscara (`src/size.py`)
 
