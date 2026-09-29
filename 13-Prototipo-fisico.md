@@ -1,7 +1,6 @@
 # 13. Prototipo físico (maqueta)
 
-> ✏️ **COMPLETAR:** fotos de la maqueta (vista general, tablero de control, sensores, banda, cajas):
-> `![Maqueta](images/maqueta_general.jpg)`
+![Maqueta](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/montaje.JPEG)
 
 ## Lista de materiales
 
@@ -19,12 +18,6 @@
 | 1 | Celular (cámara) + PC con GPU NVIDIA | Visión por computador ([14.2](14-2-Sistema-de-vision-en-tiempo-real)) |
 | — | Estructura de la banda y dos cajas/zonas de recepción | Mecánica |
 | — | Protoboard, cables | Conexiones |
-
-✏️ **COMPLETAR:** materiales de la estructura (madera, MDF, impresión 3D…), dimensiones de la banda y modelo o características del motor.
-
-## Firmware del prototipo: `motor_clasificador.ino`
-
-Por falta de tiempo, el ESP32 de la maqueta **no ejecuta OpenPLC**. Ejecuta un firmware Arduino (núcleo Arduino-ESP32 3.x, por el uso de `ledcAttach`) incluido en el [repositorio de visión](https://github.com/Limao0521/VISION_MANDARINAS/blob/main/motor_clasificador.ino). El LADDER de OpenPLC ([página 12](12-LADDER-OpenPLC)) queda diseñado para una siguiente versión.
 
 ### Funcionamiento
 
@@ -64,8 +57,6 @@ stateDiagram-v2
 
 > GPIO 5 es un pin de arranque (*strapping*) del ESP32. Funciona como salida, pero conviene moverlo a otro pin en la siguiente versión.
 
-✏️ **COMPLETAR:** cómo envía el PC los comandos `E`/`L` al puerto 8080 durante la demo (el repositorio de visión no incluye ese cliente).
-
 ## Tabla de pines
 Ver [Diagrama eléctrico](07-Diagrama-electrico) (diseño OpenPLC) y la sección anterior (firmware actual).
 
@@ -76,11 +67,3 @@ Ver [Diagrama eléctrico](07-Diagrama-electrico) (diseño OpenPLC) y la sección
 4. Calibración del potenciómetro de cada FC-51 para detectar la mandarina y no la banda vacía.
 5. Carga del firmware `motor_clasificador.ino` desde el IDE de Arduino y configuración del Wi-Fi (SSID del hotspot e IP estática).
 6. Prueba incremental: LED → sensores → START/STOP → E-STOP → un sentido → los dos sentidos e interlock → sensores de extremo → contadores → Modbus → visión.
-
-## Parámetros ajustados en el prototipo
-| Parámetro | Valor inicial | Valor final |
-|---|---|---|
-| Timeout de movimiento | 8 s | ✏️ (≈ 2 × recorrido medido) |
-| Timeout de visión | 10 s | ✏️ |
-| Tiempo de descarga | 1 s | ✏️ |
-| Recorrido centro → extremo medido | — | ✏️ |
