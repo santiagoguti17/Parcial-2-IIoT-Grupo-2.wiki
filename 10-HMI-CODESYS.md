@@ -2,11 +2,9 @@
 
 El HMI se desarrolló en **CODESYS Visualization** (objeto `HMI`) y se ejecuta en el entorno de CODESYS en modo simulación. Muestra en tiempo real las etapas del proceso, los sensores, los actuadores, la visión, las alarmas y los contadores.
 
-> ✏️ **COMPLETAR:** capturas del HMI en diferentes estados:
-> - `![HMI reposo](images/hmi_reposo.png)`
-> - `![HMI moviendo a exportación](images/hmi_export.png)`
-> - `![HMI alarma](images/hmi_alarma.png)`
-> - `![HMI caja llena](images/hmi_caja_llena.png)`
+![HMI1](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/HMI1.PNG)
+![HMI2](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/HMI2.PNG)
+![HMI3](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/HMI3.PNG)
 
 ## Distribución
 
