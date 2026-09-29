@@ -15,5 +15,5 @@ Contenido sugerido: HMI de CODESYS (start, exportación, local, conteo de cajas,
 | Archivo | Contenido | Enlace |
 |---|---|---|
 | Proyecto CODESYS | Proyecto `.project` con el LADDER, las variables y el HMI | [Archivo CodeSys](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/Clasificador_mandarinas.project) |
-| Proyecto OpenPLC | Proyecto de OpenPLC Editor 4.2.1 | [Carpeta OpenPLC] (https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/tree/main/Clasificador_OpenPLC) |
+| Proyecto OpenPLC | Proyecto de OpenPLC Editor 4.2.1 | [Carpeta OpenPLC](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/tree/main/Clasificador_OpenPLC) |
 | Repositorio de visión | Benchmark, aplicación en tiempo real, servidor Modbus, pruebas | [Repo Mandarinas](https://github.com/Limao0521/VISION_MANDARINAS) |
