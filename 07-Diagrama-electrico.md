@@ -1,7 +1,6 @@
 # 7. Diagrama eléctrico
 
-> ✏️ **COMPLETAR:** insertar el esquema eléctrico dibujado (Fritzing, KiCad, draw.io…) y fotos del cableado real:
-> `![Diagrama eléctrico](images/diagrama_electrico.png)`
+> `![Diagrama eléctrico](images/montaje.JPEG)`
 
 ## Tabla de conexiones al PLC (ESP32 DevKit 30 pines)
 
