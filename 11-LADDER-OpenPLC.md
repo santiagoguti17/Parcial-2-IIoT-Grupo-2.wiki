@@ -1,4 +1,4 @@
-# 12. LADDER en OpenPLC (controlado por sensores)
+# 11. LADDER en OpenPLC (controlado por sensores)
 
 - **Software:** OpenPLC Editor 4.2.1.
 - **Placa:** ESP32-WROOM DevKit (30 pines), cargada por USB (CP2102).
