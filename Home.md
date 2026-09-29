@@ -49,15 +49,15 @@ flowchart LR
 
 | Entregable | Enlace |
 |---|---|
-| Video demostrativo (≤ 10 min) | ✏️ **COMPLETAR:** enlace al video (reproducible en Teams, no YouTube) |
-| Proyecto CODESYS (.zip) | ✏️ **COMPLETAR** — ver [Video y archivos](20-Video-y-archivos) |
+| Video demostrativo (≤ 10 min) | [Video](https://unisabanaedu-my.sharepoint.com/:v:/g/personal/santiagourro_unisabana_edu_co/IQAP7AsBRY_1T7HMXbFZYotGAZyc78ws2nes3SWEU5K1N08?e=dIMFXY&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)|
+| Proyecto OpenPLC (.zip) | [Carpeta OpenPLC](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/tree/main/Clasificador_OpenPLC) |
 | Repositorio de visión por computador | [github.com/Limao0521/VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS) |
-| Proyecto OpenPLC (.zip) | ✏️ **COMPLETAR** — ver [Video y archivos](20-Video-y-archivos) |
+| Proyecto CODESYS (.zip | [CodeSys](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/Clasificador_mandarinas.project) |
 
 ## Equipo
 
-| Integrante | Rol |
-|---|---|
-| ✏️ Integrante 1 | ✏️ |
-| ✏️ Integrante 2 | ✏️ |
-| ✏️ Integrante 3 | ✏️ |
+| Integrante |
+|---|
+| Santiago Gutiérrez de Piñeres |
+| Luis Mario Ramírez |
+| Santiago Urrego |
