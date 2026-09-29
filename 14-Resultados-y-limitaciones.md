@@ -18,7 +18,6 @@
 - El firmware **no usa sensores**: la banda gira en el sentido de la última clase hasta recibir `S` u otra clase. No confirma la llegada al extremo.
 - Sin **START, STOP ni E-STOP físicos**, ni pilotos verde y rojo, en la maqueta. La parada de seguridad es por desconexión del PC o pérdida del Wi-Fi.
 - El conteo de mandarinas y cajas del prototipo lo lleva la visión, no un PLC.
-- ✏️ Cómo se envían los comandos `E`/`L` del PC al ESP32 (no está en el repositorio).
 
 ### Visión por computador
 - La calidad se ajustó con **4 mandarinas y manchas dibujadas** (219 recortes), sin un conjunto de prueba independiente. Con defectos naturales el desempeño puede cambiar.
