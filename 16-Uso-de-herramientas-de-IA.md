@@ -1,4 +1,4 @@
-# 18. Uso de herramientas de IA
+# 16. Uso de herramientas de IA
 
 En el proyecto la IA aparece de dos formas distintas, que se declaran por separado:
 1. **IA como parte de la solución:** modelos que clasifican las mandarinas.
