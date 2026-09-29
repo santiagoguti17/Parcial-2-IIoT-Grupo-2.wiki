@@ -5,6 +5,7 @@ Aplicación final del [repositorio VISION_MANDARINAS](https://github.com/Limao05
 ![CV1](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV1.JPEG)
 ![CV2](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/CV2.JPEG)
 
+
 ## Arquitectura
 
 ```text
