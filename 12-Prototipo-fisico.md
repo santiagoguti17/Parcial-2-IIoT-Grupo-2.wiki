@@ -1,4 +1,4 @@
-# 13. Prototipo físico (maqueta)
+# 12. Prototipo físico (maqueta)
 
 ![Maqueta](https://github.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/blob/main/images/montaje.JPEG)
 
