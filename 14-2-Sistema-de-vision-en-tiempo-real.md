@@ -2,9 +2,6 @@
 
 Aplicación final del [repositorio VISION_MANDARINAS](https://github.com/Limao0521/VISION_MANDARINAS) (`app.py`). Toma el video de una cámara, clasifica cada mandarina como **EXPORT** o **LOCAL** y publica la decisión para el PLC.
 
-> ✏️ **COMPLETAR:** capturas de la aplicación funcionando con las mandarinas reales:
-> `![Panel web](images/cv_app_panel.png)` · `![Overlay EXPORT](images/cv_app_export.png)` · `![Overlay LOCAL](images/cv_app_local.png)`
-
 ## Arquitectura
 
 ```text
@@ -83,7 +80,6 @@ La nitidez es la varianza del laplaciano a 160 px: un recorte movido o desenfoca
 | `px` | `D_px ≥ size_threshold_px` | **Activo:** 120 px |
 | `mm` | `D_mm ≥ size_threshold_mm` | 80 mm (la norma UNECE FFV-14 [8] exige un mínimo de 45 mm para mandarinas; el calibre comercial lo fija el cliente) |
 
-✏️ **COMPLETAR:** umbral de tamaño usado en la demo y por qué (p. ej. medido con las mandarinas de prueba).
 
 ## 4. Calidad superficial: manchas + Laya Vision
 
@@ -160,8 +156,6 @@ La cámara puede ser la de un celular: el navegador captura con `getUserMedia()`
 
 - `data/logs/decisions.csv`, una fila por fruta: `timestamp, track_id, yolo_conf, p_good, p_bad, diameter_px, diameter_mm, surface_good, large, decision, yolo_latency_ms, laya_latency_ms, p_laya, spot_ratio, mm_per_px, sharpness, width_px, height_px, area_px, frames_seen, trigger, note`.
 - `data/crops/export/` y `data/crops/local/`: el recorte de cada fruta clasificada, p. ej. `20260928_101500_id7_pg0.91_sp0.012_120px.jpg`. Sirven como evidencia y como dataset futuro.
-
-✏️ **COMPLETAR:** tabla o extracto del `decisions.csv` de la demo y algunos recortes de `data/crops/`.
 
 ## 8. Configuración en CODESYS (V3.5)
 
