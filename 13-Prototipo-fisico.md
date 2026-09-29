@@ -37,20 +37,20 @@ stateDiagram-v2
 | Aspecto | Implementación |
 |---|---|
 | Red | Wi-Fi en modo estación contra el hotspot, **IP estática** `192.168.43.200` |
-| Comunicación | **Servidor TCP en el puerto 8080**, un cliente a la vez. Protocolo de un carácter: `E` = EXPORT, `L` = LOCAL, `S` = detener (se aceptan también en minúscula; cualquier otro carácter se ignora) |
+| Comunicación | **Servidor TCP en el puerto 8080** |
 | Motor | Canal B del L298N: `IN3` = GPIO 4, `IN4` = GPIO 5, `ENB` = GPIO 21 (PWM 5 kHz, 8 bits) |
 | Sentido | EXPORT: IN3 = 1, IN4 = 0 · LOCAL: IN3 = 0, IN4 = 1 · detenido: IN3 = IN4 = 0. Nunca IN3 = IN4 = 1 |
 | Rampa | Sube o baja el PWM 5 unidades cada 15 ms hasta la velocidad de crucero 200/255 (≈ 0.6 s de 0 a crucero) |
 | Inversión segura | Si llega el sentido contrario, **primero frena hasta 0** y solo entonces invierte el puente H (evita la reversa brusca) |
 | Falla segura | Si se desconecta el cliente (el PC) o se pierde el Wi-Fi, la banda **se detiene** |
-| Sensores FC-51 | Previstos en GPIO 18, 19 y 23, **aún no conectados** en el firmware |
+| Sensores FC-51 | Previstos en GPIO 18, 19 y 23 |
 
 ### Diferencias con el diseño OpenPLC
 
 | Diseño ([7](07-Diagrama-electrico), [12](12-LADDER-OpenPLC)) | Firmware actual |
 |---|---|
 | Puente H canal A: IN1 = GPIO 18, IN2 = GPIO 19, ENA = GPIO 21 | Canal B: IN3 = GPIO 4, IN4 = GPIO 5, ENB = GPIO 21 |
-| El motor se detiene cuando el sensor IR del extremo detecta la mandarina | El motor sigue girando en el sentido de la última clase hasta recibir `S` u otra clase |
+| El motor se detiene cuando el sensor IR del extremo detecta la mandarina | El motor sigue girando en el sentido de la última clase hasta recibir otra clase |
 | START, STOP y E-STOP físicos; pilotos verde y rojo | No implementados en el firmware |
 | Conteo de mandarinas y cajas en el PLC | El conteo lo lleva la visión (`EXPORT_COUNT`, `LOCAL_COUNT`) |
 | Alarmas de timeout y de resultado inválido | Solo la parada por desconexión o pérdida de Wi-Fi |
