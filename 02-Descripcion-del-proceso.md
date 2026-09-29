@@ -19,7 +19,7 @@ LOCAL                    CENTRO                    EXPORTACIÓN
 ```
 
 1. El operador pone el sistema en marcha con **START**. El piloto **verde** indica que el sistema está activo.
-2. Se coloca una mandarina en el **centro** de la banda; el sensor **IR-C** la detecta y el PLC inicia un ciclo.
+2. La mandarina irá llegando al **centro** de la banda; el sensor **IR-C** la detecta y el PLC inicia un ciclo.
 3. El PLC indica que está **listo para clasificar**. El sistema de **visión por computador** toma la imagen y envía el resultado: **1 = exportación**, **2 = local**, **3 = error**.
 4. El PLC valida las condiciones de seguridad y mueve la banda:
    - Exportación → motor hacia la **derecha**.
