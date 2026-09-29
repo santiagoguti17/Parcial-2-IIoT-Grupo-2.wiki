@@ -5,9 +5,9 @@
 - **Programa:** `PLC_PRG` en **Ladder Logic Diagram (LD)**, tarea cíclica `MainTask` (20 ms).
 - **27 redes**, agrupadas en secciones y con título y comentario en cada red.
 
-![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
-![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
-![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/montaje.JPEG)
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/CodeSys1.png)
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/CodeSys2.png)
+![Imagen del montaje](https://raw.githubusercontent.com/santiagoguti17/Parcial-2-IIoT-Grupo-2/main/images/CodeSys3.png)
 
 …
 
