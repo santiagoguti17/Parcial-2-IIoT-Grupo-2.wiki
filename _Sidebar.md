@@ -13,7 +13,6 @@
 **Simulación (CODESYS)**
 - [9. LADDER CODESYS](09-LADDER-CODESYS)
 - [10. HMI CODESYS](10-HMI-CODESYS)
-- [11. Validación simulación](11-Validacion-por-simulacion)
 
 **Prototipo físico**
 - [12. LADDER OpenPLC](12-LADDER-OpenPLC)
